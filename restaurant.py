@@ -5,8 +5,8 @@ import random
 
 CREATE_DELAY = 0.2
 PROCESS_DELAY = 1.0
-MIN_CLIENTS, MAX_CLIENTS = 5, 10
-MIN_WAITERS, MAX_WAITERS = 2, 2
+MIN_CLIENTS, MAX_CLIENTS = 5, 15
+MIN_WAITERS, MAX_WAITERS = 2, 4
 
 orders = queue.Queue()
 restaurant_open = True
